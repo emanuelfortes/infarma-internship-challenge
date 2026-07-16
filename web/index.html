@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <title>Processador de Transações</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header class="cabecalho">
+        <div class="icone-topo">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+        <h1>Processador de Transações</h1>
+        <div class="divisor" aria-hidden="true">
+          <span class="linha"></span>
+          <span class="ponto"></span>
+          <span class="linha"></span>
+        </div>
+      </header>
+
+      <section id="resumo" class="resumo">
+        <article class="cartao destaque">
+          <div class="icone-cartao">
+            <i class="fa-solid fa-wallet"></i>
+          </div>
+          <div>
+            <p class="rotulo">Saldo final</p>
+            <strong id="saldo" class="valor positivo"></strong>
+            <p class="nota">Disponível</p>
+          </div>
+        </article>
+
+        <article class="cartao">
+          <div class="icone-cartao">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </div>
+          <div>
+            <p class="rotulo">Maior gasto</p>
+            <strong id="maior-gasto" class="valor alerta"></strong>
+            <p id="maior-gasto-descricao" class="nota"></p>
+          </div>
+        </article>
+      </section>
+
+      <section>
+        <h2 class="titulo-lista">
+          <i class="fa-solid fa-rectangle-list"></i>
+          Transacoes
+        </h2>
+        <ul id="lista-transacoes" class="lista"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
