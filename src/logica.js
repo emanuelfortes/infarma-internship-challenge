@@ -22,5 +22,5 @@ function encontrarMaiorGasto(lista) {
   return maior;
 }
 
-module.exports = { calcularSaldo, encontrarMaiorGasto };
+export { calcularSaldo, encontrarMaiorGasto };
 

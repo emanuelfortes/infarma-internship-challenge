@@ -5,4 +5,4 @@ const transacoes = [
   { "id": 4, "tipo": "entrada", "valor": 100.00, "descricao": "Cashback" }
 ];
 
-module.exports = transacoes;
+export default transacoes;

@@ -1,5 +1,5 @@
-const transacoes = require('./transacoes.js');
-const { calcularSaldo , encontrarMaiorGasto } = require('./logica.js');
+import transacoes from './transacoes.js';
+import { calcularSaldo, encontrarMaiorGasto } from './logica.js';
 
 const saldoFinal = calcularSaldo(transacoes);
 const maiorGasto = encontrarMaiorGasto(transacoes);
